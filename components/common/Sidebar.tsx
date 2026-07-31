@@ -18,9 +18,10 @@ export function Sidebar() {
   const [roleMenuOpen, setRoleMenuOpen] = useState(false);
 
   const categories = [
-    { id: "core", label: "Core OS" },
-    { id: "management", label: "People & Directory" },
-    { id: "intelligence", label: "AI & Security" },
+    { id: "core", label: "OS Core" },
+    { id: "agents", label: "AI Agents & Brain" },
+    { id: "profiles", label: "People & Profiles" },
+    { id: "intelligence", label: "Intelligence & Security" },
     { id: "facilities", label: "Infrastructure" },
   ];
 
